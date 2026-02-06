@@ -1,1 +1,3 @@
-version A 
+HEAD
+Version B 
+branch-B
